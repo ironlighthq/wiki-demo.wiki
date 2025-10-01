@@ -1,6 +1,7 @@
 We need to implement full-text search for the product, and we need to decide which tech stack is the most suitable.
 
-## Final Decision: TBD
+## Final Decision: 
+TBD
 
 ## Summary Table
 
